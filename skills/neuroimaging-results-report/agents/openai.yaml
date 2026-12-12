@@ -1,0 +1,4 @@
+interface:
+  display_name: "脑影像方法与结果报告"
+  short_description: "从已有脚本和结果表撰写中文科研报告，按原稿结构局部修订 Word 图文"
+  default_prompt: "请用 $neuroimaging-results-report 根据现有代码和结果表，按指定样稿撰写中文 Word 方法与结果报告。"
